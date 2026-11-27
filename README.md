@@ -2,6 +2,11 @@
 
 A lightweight REST API for browsing sample tour offerings in Jamaica. Built with Flask and Python, packaged with Docker, and supported by automated testing, container publishing, deployment, and rollback workflows.
 
+## Live Application
+
+- **Live application:** [http://145.223.74.94:8000](http://145.223.74.94:8000)
+- **Health endpoint:** [http://145.223.74.94:8000/health](http://145.223.74.94:8000/health)
+
 ## Features
 
 - **Python 3.12** — Application runtime
